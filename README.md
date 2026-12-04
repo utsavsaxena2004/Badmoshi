@@ -3,7 +3,11 @@
 [![Live Demo on Vercel](https://img.shields.io/badge/Live%20Demo-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://badmoshi-azure.vercel.app/)
 [![Three.js](https://img.shields.io/badge/Three.js-r128-000000?style=for-the-badge&logo=threedotjs&logoColor=white)](https://threejs.org/)
 
+## 📸 Screenshots
 
+| Highway Cruise | Police Chase Challan |
+| :---: | :---: |
+| ![Badmoshi Highway Cruise](badmoshi-interface.png) | ![Badmoshi Challan](badmoshi-challan.png) |
 
 
 A single-file 3D papercraft Indian highway driving simulator built with **Three.js (r128)**, **Web Audio API**, and the **iTunes Search API**. Cruise down an endless 4-lane one-way Indian expressway in a **Black Scorpio Classic S11** or **White Fortuner Legender**, race an AI **Hyundai Creta**, flash passing dippers to clear traffic, pay FASTag or smash through the NHAI Toll Naka, and download your itemized **Parivahan e-Challan PNG**.
